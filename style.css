@@ -1,0 +1,20 @@
+body {
+  background-color: black;
+  color: white;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  font-size: 80px;
+}
+
+p {
+  font-size: 30px;
+  color: red;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
