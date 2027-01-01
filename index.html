@@ -16,14 +16,22 @@
 
   <p>HELLO World
   </p>
-  <iframe
-  src="https://www.youtube.com/embed/7muviyMhuf0"
-  title="YouTube video"
-  style="width: 100%; max-width: 640px; aspect-ratio: 16 / 9; border: 0;"
-  allow="autoplay; encrypted-media; picture-in-picture"
-  referrerpolicy="strict-origin-when-cross-origin"
-  allowfullscreen>
-</iframe>
+<div class="videos">
+  <iframe src="https://www.youtube.com/embed/TmOJ05oYTOY" title="動画1" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe src="https://www.youtube.com/embed/7muviyMhuf0" title="動画2" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>.videos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.videos iframe {
+  flex: 1 1 300px;
+  max-width: 640px;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}
 
 </body>
 
