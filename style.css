@@ -32,4 +32,15 @@ img {
   max-width: 640px;
   aspect-ratio: 16 / 9;
   border: 0;
+}.rental {
+  margin: 40px auto;
+}
+
+.rental summary {
+  display: inline-block;
+  padding: 12px 40px;
+  background-color: #3d56e2;
+  color: #ffffff;
+  border-radius: 30px;
+  cursor: pointer;
 }
