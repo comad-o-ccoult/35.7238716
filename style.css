@@ -36,7 +36,8 @@ img {
   margin: 40px auto;
 }
 
-.rental summary {
+.rental a {
+  text-decoration: none;
   display: inline-block;
   padding: 12px 40px;
   background-color: #3d56e2;
