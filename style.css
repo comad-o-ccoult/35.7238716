@@ -20,3 +20,16 @@ img {
 }body {
   text-align: center;
 }
+.videos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.videos iframe {
+  flex: 1 1 300px;
+  max-width: 640px;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}
